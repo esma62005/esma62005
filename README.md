@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://esmadich.vercel.app"><img src="./assets/hero.svg" width="100%" alt="Hi, I'm Esma. AI Engineer" /></a>
+<a href="https://esmadich.vercel.app"><img src="./hero.svg" width="100%" alt="Hi, I'm Esma. AI Engineer" /></a>
 
 [Portfolio](https://esmadich.vercel.app) &nbsp;&nbsp; [CV](https://esmadich.vercel.app/resume/Esma_CV.pdf) &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/esma-dich-4490b0366) &nbsp;&nbsp; [Email](mailto:esma.dich.2005@gmail.com)
 
