@@ -1,208 +1,82 @@
-<!--
-  ESMA | GitHub Profile README
-  Theme: Dark Tech / Electric Blue
--->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:123B67,100:2563EB&height=210&section=header&text=ESMA&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=AI%20ENGINEER%20%7C%20FULL%20STACK%20DEVELOPER&descAlignY=60&descSize=16" width="100%" />
+<a href="https://esmadich.vercel.app"><img src="./assets/hero.svg" width="100%" alt="Hi, I'm Esma. AI Engineer" /></a>
 
-<a href="https://github.com/esma62005">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Building+Intelligent+Systems;Turning+Ideas+Into+Real+Applications;Exploring+AI+%26+Cybersecurity;Engineering+Solutions+That+Matter" alt="Typing SVG" />
-</a>
+[Portfolio](https://esmadich.vercel.app) &nbsp;&nbsp; [CV](https://esmadich.vercel.app/resume/Esma_CV.pdf) &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/esma-dich-4490b0366) &nbsp;&nbsp; [Email](mailto:esma.dich.2005@gmail.com)
+
+</div>
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-esma62005-161B22?style=for-the-badge&logo=github)](https://github.com/esma62005)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://esmadich.vercel.app)
+## About
 
-</div>
+I'm an AI Engineering student at the University of Tlemcen, Algeria. I build intelligent applications, reliable backend systems, and practical software.
 
----
+I understand the problem, design the architecture, build the solution, and keep improving it.
 
-## `01` — About Me
+<br/>
 
-Hi! I'm **Esma**, an AI Engineering student passionate about building intelligent software and solving real-world problems through technology.
+## Featured projects
 
-I enjoy working at the intersection of Artificial Intelligence, Software Engineering, and Cybersecurity.
+### [UniLost](https://esmadich.vercel.app/projects/unilost)
+A lost and found platform that helps university students report and recover items.<br/>
+`FastAPI` `PostgreSQL` `Flutter` `AI`
 
-My approach is simple: understand the problem, design the architecture, build the solution, and keep improving it.
+### [MedVision AI](https://esmadich.vercel.app/projects/medvision-ai)
+Deep learning analysis of X-ray images, with predictions in a web dashboard.<br/>
+`TensorFlow` `Deep Learning` `Computer Vision`
 
-- 🎓 AI Engineering Student — University of Tlemcen, Algeria.
-- 🤖 Interested in Machine Learning, Deep Learning, and intelligent systems.
-- 💻 Building full-stack applications and backend systems.
-- 🔐 Exploring Cybersecurity and AI-powered security solutions.
-- 🧠 Interested in Local AI, automation, and intelligent agents.
-- 🚀 Always learning, experimenting, and building.
-
----
-
-## `02` — Technical Arsenal
-
-### Programming Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,js,ts,cpp,html,css&theme=dark" />
-</p>
-
-### AI & Data Science
-
-<p>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" />
-</p>
-
-### Backend & Frontend
-
-<p>
-<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,react,nextjs,tailwind&theme=dark" />
-</p>
-
-### Databases & Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,docker,git,github,linux,vscode&theme=dark" />
-</p>
-
----
-
-## `03` — Featured Engineering Projects
-
-A selection of projects reflecting my interests in intelligent systems, software engineering, and security.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🧠 SudoAsk
-**Local AI Assistant**
-
-A project focused on building a locally running AI assistant with conversational memory, document-based RAG, agent capabilities, and Linux integration.
-
-`Python` `FastAPI` `Ollama` `SQLite` `RAG`
-
-</td>
-<td width="50%" valign="top">
-
-### 🏥 MedVision
-**AI & Computer Vision**
-
-An AI-focused project exploring medical image analysis and intelligent visual recognition.
-
-`Python` `Deep Learning` `Computer Vision`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🛡️ CyberCraft
-**Cybersecurity Learning Platform**
-
-A Minecraft-inspired cybersecurity experience designed to make security learning interactive through challenges, missions, and gamification.
-
+### [CyberCraft](https://esmadich.vercel.app/projects/cybercraft)
+Security basics turned into hands-on, game-style challenges. [Source code](https://github.com/esma62005/cyber_craft)<br/>
 `Python` `FastAPI` `Vite` `Cybersecurity`
 
-[↗ View Repository](https://github.com/esma62005/cyber_craft)
+<details>
+<summary><b>More projects</b></summary>
+<br/>
 
-</td>
-<td width="50%" valign="top">
+| Project | What it is | Built with |
+|---|---|---|
+| SudoAsk | Local AI assistant with memory, RAG and agents | Python, FastAPI, Ollama, SQLite |
+| [The Last Protocol](https://github.com/esma62005/-The-Last-Protocol-platform) | Collaborative platform with teams and authentication | Next.js, FastAPI |
+| TwinGuard | Network security concept using digital twins and AI | Linux, eBPF |
+| CompStock | Practical software application | Database, web technologies |
 
-### ⚡ The Last Protocol
-**Full Stack Platform**
+</details>
 
-A collaborative platform featuring team management, authentication, and project-oriented workflows.
+<br/>
 
-`Next.js` `FastAPI` `Python`
+## Toolbox
 
-[↗ View Repository](https://github.com/esma62005/-The-Last-Protocol-platform)
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=python,java,js,ts,cpp,html,css&theme=dark" alt="Python, Java, JavaScript, TypeScript, C++, HTML, CSS" />
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+**AI and data**<br/>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" alt="PyTorch, TensorFlow, scikit-learn, OpenCV" />
 
-### 🌐 TwinGuard
-**AI & Cybersecurity**
+**Web and backend**<br/>
+<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,react,nextjs,tailwind&theme=dark" alt="FastAPI, Flask, Node.js, React, Next.js, Tailwind" />
 
-An intelligent network security concept combining network monitoring, digital twins, and AI-assisted security mechanisms.
+**Data and tools**<br/>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,docker,git,github,linux,vscode&theme=dark" alt="PostgreSQL, MySQL, SQLite, MongoDB, Docker, Git, GitHub, Linux, VS Code" />
 
-`Linux` `eBPF` `AI` `Networking`
+<br/>
 
-</td>
-<td width="50%" valign="top">
+## Now
 
-### 💻 CompStock
-**Software Engineering**
+Building local AI systems, developing intelligent applications, and exploring AI-powered security.
 
-A software project focused on developing practical application solutions and improving software engineering skills.
+<br/>
 
-`Software Development` `Database` `Web Technologies`
-
-</td>
-</tr>
-</table>
-
----
-
-## `04` — Current Focus
-
-```python
-class Esma:
-    def __init__(self):
-        self.role = "AI Engineer"
-        self.interests = [
-            "Artificial Intelligence",
-            "Machine Learning",
-            "Full Stack Development",
-            "Cybersecurity",
-            "Intelligent Agents"
-        ]
-
-        self.current_focus = [
-            "Building local AI systems",
-            "Developing intelligent applications",
-            "Exploring AI-powered security"
-        ]
-
-    def philosophy(self):
-        return "Learn. Build. Experiment. Improve."
-```
-
----
-
-## `05` — GitHub Analytics
+## Activity
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=esma62005&show_icons=true&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=3B82F6&text_color=C9D1D9&rank_icon=github" alt="GitHub Statistics" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=esma62005&layout=compact&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9" alt="Top Languages" />
-
-<img width="90%" src="https://streak-stats.demolab.com?user=esma62005&theme=transparent&hide_border=true&ring=3B82F6&fire=60A5FA&currStreakLabel=60A5FA" alt="GitHub Streak" />
-
+<img width="90%" src="https://streak-stats.demolab.com?user=esma62005&hide_border=true&background=0B0B0B&ring=60A5FA&fire=60A5FA&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF" alt="GitHub streak" />
 </div>
 
----
-
-## `06` — Let's Connect
-
-I'm always interested in exchanging ideas, collaborating on meaningful projects, and exploring new opportunities in technology.
+<br/>
 
 <div align="center">
 
-<a href="https://github.com/esma62005">
-<img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://esmadich.vercel.app">
-<img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
-
-<!-- Add your LinkedIn and professional email badges here when ready. -->
-
-<br/><br/>
-
-**"Engineering intelligence. Building possibilities."**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:123B67,100:0B1220&height=110&section=footer" width="100%" />
+**Got a project or a question? [Write to me](https://esmadich.vercel.app/contact).**
 
 </div>
